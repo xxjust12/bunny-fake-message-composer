@@ -1,0 +1,15 @@
+{
+  "name": "FakeMessageComposer",
+  "description": "Create fake messages from any user in any channel (local only)",
+  "authors": [
+    {
+      "name": "Your Name",
+      "id": "0"
+    }
+  ],
+  "main": "index.tsx",
+  "vendetta": {
+    "required": true
+  }
+}
+
